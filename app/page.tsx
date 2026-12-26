@@ -97,27 +97,27 @@ const experience = [
 ]
 const projects = [
   {
-    title: "CraveKart",
-    subtitle: "Modern Food Ordering Website",
+    title: "Drishti AI",
+    subtitle: "Full-Stack Recruitment Analytics Platform",
 
-    logo: "/cravekart-logo.png",
+    logo: "/drishti-ai-logo.png",
 
     description:
-      "CraveKart is a Responsive Food ordering Web Application inspired by Swiggy. It allows users to browse restaurants, search dynamically, filter restaurants, and enjoy a smooth user experience with shimmer loading and responsive design.",
+      "Drishti AI is a full-stack recruitment analytics platform that evaluates and ranks candidates against job descriptions using a weighted scoring algorithm combining skill matching, experience analysis, and keyword similarity. It includes resume parsing, skill gap analysis, interactive score adjustment, and secure multi-tenant access with JWT authentication and role-based access control.",
 
     technologies: [
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
+      "React 19",
       "Vite",
-      "React Router",
-      "Swiggy API",
-      "Shimmer UI"
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT"
     ],
 
-    github: "https://github.com/shivamgupta911/cravekart",
+    github: "https://github.com/shivamgupta911/drishti-ai",
 
-    live: "https://cravekart.vercel.app"
+    live: "https://drishti-ai-virid.vercel.app/"
   }
 ];
 
